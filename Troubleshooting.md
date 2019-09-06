@@ -9,15 +9,20 @@ That all indicators are green means that here not the NI cards are causing the t
 
 #### Solution:
 1) Make sure that Igor is completely closed
-2) Go to the `...\ScanM_Settings` folder in the Ìgor Pro 6 User Files` directory and every file that has the extention `.ini`. One can also delete the whole content of that folder; the files here are just saving user setting such as what color palettes are used with what scan configuration. 
+2) Go to the `...\ScanM_Settings` folder in the Ìgor Pro 6 User Files` directory and every file that
+   has the extention `.ini`. One can also delete the whole content of that folder; the files here are 
+   just saving user setting such as what color palettes are used with what scan configuration. 
 
-  > WARNING: _Before deleting anything, make sure that you are in the correct folder!_
+    > WARNING: _Before deleting anything, make sure that you are in the correct folder!_
 
-![](https://github.com/eulerlab/ScanM_support/blob/master/pics/Screen-2019-09-06_09-54-27.jpg)
+   ![](https://github.com/eulerlab/ScanM_support/blob/master/pics/Screen-2019-09-06_09-54-27.jpg)
 
-3) Start Igor and ScanM again. When it does not find the `.ini` file it recreates it automatically with default settings. Because ScanM also misses other files, the history window looks like this:
+3) Start Igor and ScanM again. When it does not find the `.ini` file it recreates it automatically 
+   with default settings. 
 
-![](https://github.com/eulerlab/ScanM_support/blob/master/pics/Screen-2019-09-06_09-55-16.jpg)
+   Because ScanM also misses other files, the history window looks like this:
+
+   ![](https://github.com/eulerlab/ScanM_support/blob/master/pics/Screen-2019-09-06_09-55-16.jpg)
 
 The `.ini` file is written to the folder upon the next regular shutdown of ScanM. Therefore, if you want to be on the safe side or restore some settings in the `.ini` file. Close Igor again (and edit the file, if needed).
 
