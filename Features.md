@@ -20,7 +20,8 @@ Instructions:
 Overlays work only for two channels, one is shown in red, the other in green (can be modified later if wished)
 and only for y-x image scans. To use overlays: 
 
-![](https://github.com/eulerlab/ScanM_support/blob/master/pics/overlays.png)
+![](https://github.com/eulerlab/ScanM_support/blob/master/pics/Overlays.png)
+ 
 
 1. Switch on overlay feature (see **(1)** in image above)
 
