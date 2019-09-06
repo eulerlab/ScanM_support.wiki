@@ -4,8 +4,6 @@ Sometimes ScanM starts completely normal and successfully connects all devices (
 
 ![](https://github.com/eulerlab/ScanM_support/blob/master/pics/Screen-2019-09-06_09-53-35.jpg)
 
-### Issue: 
+*Issue:* That all indicators are green means that here not the NI cards are causing the trouble but that the Igor code crashed. A likely reason is that ScanM was not able to write a valid `.ini` file into the `...\ScanM_Settings` folder. When it tries to load the damaged file, it crashes.
 
-_That all indicators are green means that here not the NI cards are causing the trouble but that the Igor code crashed. A likely reason is that ScanM was not able to write a valid `.ini` file into the `...\ScanM_Settings` folder. When it tries to load the damaged file, it crashes._
-
-### Solution: 
+*Solution:* dsds 
