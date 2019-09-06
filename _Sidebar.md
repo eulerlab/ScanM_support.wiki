@@ -7,6 +7,6 @@
 
 2. User manual (preliminary)  
 2.1 [Scan configurations](https://github.com/eulerlab/ScanM_support/wiki/Scan-Configuration-Files)  
-2.2 [Specific features](https://github.com/teuler/ScanM_support/wiki/ScanM_Features)
+2.2 [Specific features](https://github.com/eulerlab/ScanM_support/wiki/Features)
 
 3. Troubleshooting
