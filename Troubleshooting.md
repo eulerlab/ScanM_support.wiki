@@ -24,6 +24,8 @@ That all indicators are green means that here not the NI cards are causing the t
 
    ![](https://github.com/eulerlab/ScanM_support/blob/master/pics/Screen-2019-09-06_09-55-16.jpg)
 
+   These warnings can be ignored.
+
    The `.ini` file is written to the folder upon the next regular shutdown of ScanM. Therefore, 
    if you want to be on the safe side or restore some settings in the `.ini` file. Close Igor again 
    (and edit the file, if needed).
