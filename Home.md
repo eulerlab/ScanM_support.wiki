@@ -2,8 +2,6 @@ ScanM is a two-photon imaging software package for MOM-type microscopes from Sut
 
 ScanM was designed and developed by Winfried Denk, Michael Müller (both MPI for Neurobiology, Munich) and Thomas Euler (CIN, University of Tübingen).
 
-[Home](https://github.com/eulerlab/ScanM_support/wiki)   
-
 1. Getting started ...  
 1.1 [Installation](https://github.com/eulerlab/ScanM_support/wiki/Installation)   
 1.2 [Release notes](https://github.com/eulerlab/ScanM_support/wiki/Release-Notes)  
