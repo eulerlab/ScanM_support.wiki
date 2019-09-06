@@ -8,8 +8,8 @@ ScanM was designed and developed by Winfried Denk, Michael Müller (both MPI for
 1.3 [Issues](https://github.com/eulerlab/ScanM_support/wiki/Issues)   
 
 2. User manual (preliminary)  
-2.1 [Scan configurations](https://github.com/teuler/ScanM_support/wiki/ScanM_Scan-Configurations)  
-2.2 [Specific features](https://github.com/teuler/ScanM_support/wiki/ScanM_Features)
+2.1 [Scan configurations](https://github.com/eulerlab/ScanM_support/wiki/Scan-Configuration-Files)  
+2.2 [Specific features](https://github.com/eulerlab/ScanM_support/wiki/Features)
 
 3. Troubleshooting
 
