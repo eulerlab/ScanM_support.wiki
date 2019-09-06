@@ -1,6 +1,6 @@
 ## Scan warping
 
-![](https://github.com/eulerlab/ScanM_support/blob/master/pics/pic_warp_wNumbers_small.png)
+![](https://github.com/eulerlab/ScanM_support/blob/master/pics/Warp_wNumbers.png)
 
 Instructions:
 
