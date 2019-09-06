@@ -2,8 +2,6 @@
 
 ![](https://github.com/eulerlab/ScanM_support/blob/master/pics/Warp_wNumbers.png)
 
-Instructions:
-
 1) To toggle the warp control window  
 2) Warp control window - still preliminary  
 3) Banana scan parameter  
@@ -22,6 +20,7 @@ and only for y-x image scans. To use overlays:
 
 ![](https://github.com/eulerlab/ScanM_support/blob/master/pics/Overlays.png)
  
+To use overlays: 
 
 1. Switch on overlay feature (see **(1)** in image above)
 
