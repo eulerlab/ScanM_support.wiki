@@ -36,9 +36,9 @@ That all indicators are green means that here not the NI cards are causing the t
 
 ## Other issues reported by users
 
-### <a name="AOrange"></a> Some issue that Filip Janiak came across with (hopefully) a solution:
+### <a name="AOrange"></a> AO range issue ...
 
-Igor crashes if configuration files contain the following lines:
+Some issue that Filip Janiak came across with (hopefully) a solution. Igor crashes if configuration files contain the following lines:
 ```
 cp.minAO_V                          = -4.0      // AO voltage range minimum
 cp.maxAO_V                          = +4.0      // AO voltage range maximum
