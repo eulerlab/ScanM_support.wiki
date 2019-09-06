@@ -30,5 +30,36 @@ That all indicators are green means that here not the NI cards are causing the t
    if you want to be on the safe side or restore some settings in the `.ini` file. Close Igor again 
    (and edit the file, if needed).
 
+## Other issues reported by users
 
+### Some issue that Filip Janiak came across with (hopefully) a solution:
 
+Igor crashes if configuration files contain the following lines:
+```
+cp.minAO_V                          = -4.0      // AO voltage range minimum
+cp.maxAO_V                          = +4.0      // AO voltage range maximum
+```
+instead of
+
+```
+cp.minAO_V                          = -10.0      // AO voltage range minimum
+cp.maxAO_V                          = +10.0      // AO voltage range maximum
+```
+
+I am not sure what the reason for the crash is but I think it is related with safety checks (if the scanner range is valid) I added to the DLL at some point. My logic was that the AO voltage ranges given in the scan configuration files are only for the calculation of the scan path - if there was crap then a single wrong configuration file could scrap the scanners. Therefore, I added absolute limits to the ScM_USER_DEFINITION.ipf (see below), such that there is a single place where one could set the maximally allowed range. The DLL uses these ranges to clip the scan path, preventing the scanners from being damaged while avoiding to stop the program (as earlier versions of ScanM did).
+
+Why ScanM does not tolerate values other than -10 /+10 V in the configuration files (I did not explore what values else are allowed), I have to check. But I would say that this is not an urgent problem, as the safety limits are set in ScM_USER_DEFINITION.ipf.
+
+```// - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+// AO channel output ranges
+//
+// This defines the maximally allowed x-y scanner range (in V);
+// voltages below -SCM_maxRangeScannerX_V/2 and above
+// +SCM_maxRangeScannerX_V/2 (e.g. allowed herer -4.0 ... +4.0 V)
+// will be clipped in the ScM.dll
+//
+// IMPORTANT: Using the wrong values here can damage the scanner driver
+// and/or even the scanners!!!!!
+//
+constant        SCM_maxRangeScannerX_V    = 8.0
+constant        SCM_maxRangeScannerY_V    = 8.0```
