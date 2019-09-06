@@ -1,4 +1,4 @@
-[Home](https://github.com/teuler/ScanM_support/wiki)   
+[Home](https://github.com/eulerlab/ScanM_support/wiki)   
 
 1. Getting started ...  
 1.1 [Installation](https://github.com/teuler/ScanM_support/wiki/ScanM__Installation)   
