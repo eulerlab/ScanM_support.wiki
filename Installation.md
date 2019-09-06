@@ -1,8 +1,6 @@
-## Installation
-
 *IMPORTANT:* The ScanM imaging package requires the 32bit version IgorPro 6. The stand-alone ScanM file reader also works with IgorPro 7, although currently only with the 32bit version.
 
-### 1. Only the ScanM file reader
+## 1. Only the ScanM file reader
 
 Get the latest ScanM package as a ZIP file from GitHub and search for the folder where IgorPro keeps the the 
 user-specific files (workspace). The path is usually something like: ```C:\User Documents\WaveMetrics\Igor Pro 6 User Files```. Note that depending on which version - master or development - was downloaded, ```ScanM-xxx``` refers to ``ScanM-master``` or ```ScanM-development``` in the following. 
@@ -20,9 +18,9 @@ user-specific files (workspace). The path is usually something like: ```C:\User 
 5. In ```...\Igor Pro 6 User Files\Igor Procedures``` make a shortcut to ```...\Igor Pro 6 User Files\User Procedures\ScanM\ScM_FileIO.ipf```. 
 
 
-### 2. The complete ScanM imaging software
+## 2. The complete ScanM imaging software
 
-#### 2.1 Preparations
+### 2.1 Preparations
 
 1. Install Wavemetrics Igor v6.x; independent of the Windows version always the 32bit version of Igor.
    
@@ -58,7 +56,7 @@ user-specific files (workspace). The path is usually something like: ```C:\User 
 
    * Allow Igor to run "as administrator" by changing the properties of the Igor start link.
 
-#### 2.2 Actual installation of ScanM
+### 2.2 Actual installation of ScanM
 
 Get the latest ScanM package as a ZIP file from GitHub and search for the folder where IgorPro keeps the the 
 user-specific files. The path is usually something like: ```C:\User Documents\WaveMetrics\Igor Pro 6 User Files```.
