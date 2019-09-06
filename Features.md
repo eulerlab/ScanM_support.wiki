@@ -1,6 +1,6 @@
 ## Scan warping
 
-![](https://github.com/teuler/ScanM/blob/Development/__Documents/__sphinx/source/_img/pic_warp_wNumbers_small.png)
+![](https://github.com/eulerlab/ScanM_support/blob/master/pics/pic_warp_wNumbers_small.png)
 
 Instructions:
 
@@ -20,7 +20,7 @@ Instructions:
 Overlays work only for two channels, one is shown in red, the other in green (can be modified later if wished)
 and only for y-x image scans. To use overlays: 
 
-![](https://github.com/teuler/ScanM/blob/Development/__Documents/__sphinx/source/_img/pict_overlays_small.png)
+![](https://github.com/eulerlab/ScanM_support/blob/master/pics/pict_overlays_small.png)
 
 1. Switch on overlay feature (see **(1)** in image above)
 
