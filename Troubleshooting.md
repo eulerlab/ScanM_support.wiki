@@ -1,4 +1,8 @@
-## "Igor has stopped working ..."
+- ["Igor has stopped working ..."](#IgorStopped1)
+- [AO range issue](#AOrange)
+
+
+## <a name="IgorStopped1"></a> "Igor has stopped working ..."
 
 Sometimes ScanM starts completely normal and successfully connects all devices (see green indicators in the image below), but then crashes after loading all scan configurations with the following message:
 
@@ -32,7 +36,7 @@ That all indicators are green means that here not the NI cards are causing the t
 
 ## Other issues reported by users
 
-### Some issue that Filip Janiak came across with (hopefully) a solution:
+### <a name="AOrange"></a> Some issue that Filip Janiak came across with (hopefully) a solution:
 
 Igor crashes if configuration files contain the following lines:
 ```
